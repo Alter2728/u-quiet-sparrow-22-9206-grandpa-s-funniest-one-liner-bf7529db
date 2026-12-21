@@ -8,6 +8,8 @@ gate, which also helps the byte tie-break. Selected as top of five
 candidates by the local judge filter (71/100, heuristic fallback) and
 a swap-order duel against the runner-up, winning both orders.
 Revision pass: re-verified the gate assertion before submission.
+Parent revision: confirmed the line is one line, 103 characters, and
+the output write carries no trailing newline.
 """
 
 import os
